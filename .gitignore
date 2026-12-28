@@ -7,3 +7,4 @@ __pycache__/
 # Secrets: API key (bai 16 se dung)
 .env
 Course Content/Course Content.docx
+logs/
