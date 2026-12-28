@@ -1,0 +1,9 @@
+# Virtual environment (bai 13)
+venv/
+
+# Python bytecode cache
+__pycache__/
+
+# Secrets: API key (bai 16 se dung)
+.env
+Course Content/Course Content.docx
